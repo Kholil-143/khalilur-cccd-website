@@ -107,9 +107,10 @@
   }
   .eyebrow .dot{width:7px; height:7px; border-radius:50%; background:var(--emerald); box-shadow:0 0 0 4px rgba(47,191,143,.18)}
   h1{
-    font-size:clamp(2.5rem, 5.6vw, 4.1rem); line-height:1.22; font-weight:800;
+    font-size:clamp(1.8rem, 6vw, 3.6rem); line-height:1.22; font-weight:800;
     margin:22px 0 4px; letter-spacing:-.01em;
   }
+  h1 .name-line{white-space:nowrap}
   h1 .thin{display:block; font-size:.52em; font-weight:600; color:var(--muted); margin-top:10px}
   .latin-name{
     font-family:var(--serif); font-size:clamp(1.05rem,2.2vw,1.35rem);
@@ -137,14 +138,9 @@
   .btn-ghost:hover{border-color:var(--gold); color:var(--gold-soft); transform:translateY(-2px)}
 
   .portrait-wrap{position:relative; justify-self:center; width:min(380px, 88vw)}
-  .portrait-wrap::before{
-    content:""; position:absolute; inset:0; transform:translate(18px,18px);
-    border:1px solid rgba(47,191,143,.45); border-radius:22px;
-  }
   .portrait{
     position:relative; border-radius:22px; overflow:hidden;
-    border:1px solid var(--line);
-    outline:1px solid rgba(201,162,39,.35); outline-offset:6px;
+    border:1.5px solid rgba(201,162,39,.55);
     box-shadow:0 34px 70px rgba(0,0,0,.55);
   }
   .portrait img{width:100%; height:auto; aspect-ratio:1/1.02; object-fit:cover; object-position:50% 22%}
@@ -311,7 +307,7 @@
     <div class="hero-in">
       <div class="reveal on">
         <span class="eyebrow"><span class="dot"></span> অফিসিয়াল ওয়েবসাইট</span>
-        <h1>হাফেজ খলিলুর রহমান
+        <h1><span class="name-line">হাফেজ খলিলুর রহমান</span>
           <span class="thin">কুরআনের হাফেজ ও দাওরায়ে হাদিসের ছাত্র</span>
         </h1>
         <div class="latin-name">Hafez Khalilur Rahman</div>
